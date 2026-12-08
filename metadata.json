@@ -1,0 +1,6 @@
+{
+  "name": "CodeLyric Studio",
+  "description": "Beat-synced JavaScript code lyric motion graphic editor with LRC timing, real-time audio analysis, and lag-free MP4/WebM export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
